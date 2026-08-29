@@ -1,9 +1,9 @@
 ---
-name: validated-planning
+name: rnn-plan
 description: Create or revise an implementation plan in docs/plans/, validate it with reviewer, consult oracle, resolve unclear questions with scout from code/history/docs, then restructure it into gated incremental phases and require final reviewer revalidation after implementation.
 ---
 
-# Validated Planning
+# RNN Plan
 
 Use this skill when the operator wants a real implementation plan, not immediate coding.
 
